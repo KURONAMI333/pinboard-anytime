@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "핀보드",
+  "item.pinboard_anytime.pinboard": "핀보드",
+  "block.pinboard_anytime.ender_pinboard": "엔더 핀보드",
+  "item.pinboard_anytime.ender_pinboard": "엔더 핀보드",
+
+  "block.pinboard_anytime.pinboard.tooltip": "우클릭하여 메모를 읽고 붙일 수 있습니다.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "모든 엔더 핀보드는 서버 전체에서 같은 메모를 공유합니다.",
+
+  "screen.pinboard_anytime.title": "핀보드",
+  "screen.pinboard_anytime.ender_title": "엔더 핀보드",
+  "screen.pinboard_anytime.subtitle": "%d / %d 메모",
+  "screen.pinboard_anytime.editor": "새 메모",
+  "screen.pinboard_anytime.empty": "아직 메모가 없습니다",
+  "screen.pinboard_anytime.untitled": "제목 없음",
+  "screen.pinboard_anytime.no_selection": "목록에서 메모를 선택하세요.",
+  "screen.pinboard_anytime.new": "새로 작성",
+  "screen.pinboard_anytime.delete": "삭제",
+  "screen.pinboard_anytime.close": "닫기",
+  "screen.pinboard_anytime.save": "저장",
+  "screen.pinboard_anytime.cancel": "취소",
+  "screen.pinboard_anytime.field.title": "제목",
+  "screen.pinboard_anytime.field.title.hint": "선택 사항",
+  "screen.pinboard_anytime.field.body": "내용",
+  "screen.pinboard_anytime.field.body.hint": "여기에 메모를 작성하세요…",
+  "screen.pinboard_anytime.location": "위치 %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "내 위치 첨부",
+
+  "pinboard_anytime.msg.delete_denied": "이 메모는 삭제할 수 없습니다.",
+  "pinboard_anytime.msg.board_full": "이 보드가 가득 찼습니다.",
+  "pinboard_anytime.msg.player_limit": "엔더 핀보드 메모 한도에 도달했습니다.",
+  "pinboard_anytime.msg.login_new_notes": "엔더 핀보드에 새 메모가 %s개 있습니다.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "핀보드를 제작하고 친구에게 메모를 남기세요",
+  "advancement.pinboard_anytime.ender.title": "엔드 너머로",
+  "advancement.pinboard_anytime.ender.description": "엔더 핀보드를 제작하여 서버 전체에서 메모를 공유하세요",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — 설정",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "로컬 핀보드 최대 메모 수",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "엔더 핀보드 최대 메모 수",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "플레이어당 엔더 메모 한도 (0 = 무제한)",
+  "pinboard_anytime.configuration.maxTitleLength": "제목 최대 길이 (글자)",
+  "pinboard_anytime.configuration.maxBodyLength": "내용 최대 길이 (글자)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "로컬 삭제를 작성자/관리자로 제한",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "엔더 삭제를 작성자/관리자로 제한",
+  "pinboard_anytime.configuration.loginNotify": "접속 시 새 엔더 메모 알림"
+}

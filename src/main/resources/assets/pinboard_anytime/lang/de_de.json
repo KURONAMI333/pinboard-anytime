@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Pinnwand",
+  "item.pinboard_anytime.pinboard": "Pinnwand",
+  "block.pinboard_anytime.ender_pinboard": "Ender-Pinnwand",
+  "item.pinboard_anytime.ender_pinboard": "Ender-Pinnwand",
+
+  "block.pinboard_anytime.pinboard.tooltip": "Rechtsklick zum Lesen und Anpinnen von Notizen.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "Alle Ender-Pinnwände teilen serverweit dieselben Notizen.",
+
+  "screen.pinboard_anytime.title": "Pinnwand",
+  "screen.pinboard_anytime.ender_title": "Ender-Pinnwand",
+  "screen.pinboard_anytime.subtitle": "%d / %d Notizen",
+  "screen.pinboard_anytime.editor": "Neue Notiz",
+  "screen.pinboard_anytime.empty": "Noch keine Notizen",
+  "screen.pinboard_anytime.untitled": "Ohne Titel",
+  "screen.pinboard_anytime.no_selection": "Wähle eine Notiz aus der Liste.",
+  "screen.pinboard_anytime.new": "Neu",
+  "screen.pinboard_anytime.delete": "Löschen",
+  "screen.pinboard_anytime.close": "Schließen",
+  "screen.pinboard_anytime.save": "Speichern",
+  "screen.pinboard_anytime.cancel": "Abbrechen",
+  "screen.pinboard_anytime.field.title": "Titel",
+  "screen.pinboard_anytime.field.title.hint": "Optionaler Titel",
+  "screen.pinboard_anytime.field.body": "Text",
+  "screen.pinboard_anytime.field.body.hint": "Schreibe hier deine Notiz…",
+  "screen.pinboard_anytime.location": "bei %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Meinen Standort anhängen",
+
+  "pinboard_anytime.msg.delete_denied": "Du kannst diese Notiz nicht löschen.",
+  "pinboard_anytime.msg.board_full": "Diese Pinnwand ist voll.",
+  "pinboard_anytime.msg.player_limit": "Du hast dein Notizlimit an der Ender-Pinnwand erreicht.",
+  "pinboard_anytime.msg.login_new_notes": "%s neue Notiz(en) an der Ender-Pinnwand.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Stelle eine Pinnwand her und hinterlasse deinen Freunden eine Notiz",
+  "advancement.pinboard_anytime.ender.title": "Über das End hinaus",
+  "advancement.pinboard_anytime.ender.description": "Stelle eine Ender-Pinnwand her, um Notizen serverweit zu teilen",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Konfiguration",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Max. Notizen pro lokaler Pinnwand",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Max. Notizen an der Ender-Pinnwand",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Max. Ender-Notizen pro Spieler (0 = unbegrenzt)",
+  "pinboard_anytime.configuration.maxTitleLength": "Max. Titellänge (Zeichen)",
+  "pinboard_anytime.configuration.maxBodyLength": "Max. Textlänge (Zeichen)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Lokales Löschen auf Autor/Op beschränken",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Ender-Löschen auf Autor/Op beschränken",
+  "pinboard_anytime.configuration.loginNotify": "Beim Login über neue Ender-Notizen informieren"
+}

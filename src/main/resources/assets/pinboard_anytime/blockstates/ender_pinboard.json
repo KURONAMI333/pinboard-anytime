@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "pinboard_anytime:block/ender_pinboard" },
+    "facing=west":  { "model": "pinboard_anytime:block/ender_pinboard", "y": 90 },
+    "facing=north": { "model": "pinboard_anytime:block/ender_pinboard", "y": 180 },
+    "facing=east":  { "model": "pinboard_anytime:block/ender_pinboard", "y": 270 }
+  }
+}

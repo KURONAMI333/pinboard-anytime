@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Tablón de notas",
+  "item.pinboard_anytime.pinboard": "Tablón de notas",
+  "block.pinboard_anytime.ender_pinboard": "Tablón del End",
+  "item.pinboard_anytime.ender_pinboard": "Tablón del End",
+
+  "block.pinboard_anytime.pinboard.tooltip": "Clic derecho para leer y fijar notas.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "Todos los tablones del End comparten las mismas notas en todo el servidor.",
+
+  "screen.pinboard_anytime.title": "Tablón de notas",
+  "screen.pinboard_anytime.ender_title": "Tablón del End",
+  "screen.pinboard_anytime.subtitle": "%d / %d notas",
+  "screen.pinboard_anytime.editor": "Nueva nota",
+  "screen.pinboard_anytime.empty": "Aún no hay notas",
+  "screen.pinboard_anytime.untitled": "Sin título",
+  "screen.pinboard_anytime.no_selection": "Selecciona una nota de la lista.",
+  "screen.pinboard_anytime.new": "Nueva",
+  "screen.pinboard_anytime.delete": "Eliminar",
+  "screen.pinboard_anytime.close": "Cerrar",
+  "screen.pinboard_anytime.save": "Guardar",
+  "screen.pinboard_anytime.cancel": "Cancelar",
+  "screen.pinboard_anytime.field.title": "Título",
+  "screen.pinboard_anytime.field.title.hint": "Título opcional",
+  "screen.pinboard_anytime.field.body": "Cuerpo",
+  "screen.pinboard_anytime.field.body.hint": "Escribe tu nota aquí…",
+  "screen.pinboard_anytime.location": "en %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Adjuntar mi ubicación",
+
+  "pinboard_anytime.msg.delete_denied": "No puedes eliminar esta nota.",
+  "pinboard_anytime.msg.board_full": "Este tablón está lleno.",
+  "pinboard_anytime.msg.player_limit": "Has alcanzado tu límite de notas en el Tablón del End.",
+  "pinboard_anytime.msg.login_new_notes": "%s nota(s) nueva(s) en el Tablón del End.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Fabrica un tablón de notas y deja un mensaje a tus amigos",
+  "advancement.pinboard_anytime.ender.title": "Más allá del End",
+  "advancement.pinboard_anytime.ender.description": "Fabrica un Tablón del End para compartir notas en todo el servidor",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Configuración",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Máx. notas por tablón local",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Máx. notas en el Tablón del End",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Máx. notas del End por jugador (0 = sin límite)",
+  "pinboard_anytime.configuration.maxTitleLength": "Longitud máx. del título (caracteres)",
+  "pinboard_anytime.configuration.maxBodyLength": "Longitud máx. del cuerpo (caracteres)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Restringir borrado local a autor/op",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Restringir borrado del End a autor/op",
+  "pinboard_anytime.configuration.loginNotify": "Avisar de notas nuevas del End al entrar"
+}

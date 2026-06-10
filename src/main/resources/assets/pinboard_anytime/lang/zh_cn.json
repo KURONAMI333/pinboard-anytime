@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "公告板",
+  "item.pinboard_anytime.pinboard": "公告板",
+  "block.pinboard_anytime.ender_pinboard": "末影公告板",
+  "item.pinboard_anytime.ender_pinboard": "末影公告板",
+
+  "block.pinboard_anytime.pinboard.tooltip": "右键阅读并张贴便条。",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "所有末影公告板在全服共享同一批便条。",
+
+  "screen.pinboard_anytime.title": "公告板",
+  "screen.pinboard_anytime.ender_title": "末影公告板",
+  "screen.pinboard_anytime.subtitle": "%d / %d 条便条",
+  "screen.pinboard_anytime.editor": "新建便条",
+  "screen.pinboard_anytime.empty": "还没有便条",
+  "screen.pinboard_anytime.untitled": "无标题",
+  "screen.pinboard_anytime.no_selection": "请从列表中选择一条便条。",
+  "screen.pinboard_anytime.new": "新建",
+  "screen.pinboard_anytime.delete": "删除",
+  "screen.pinboard_anytime.close": "关闭",
+  "screen.pinboard_anytime.save": "保存",
+  "screen.pinboard_anytime.cancel": "取消",
+  "screen.pinboard_anytime.field.title": "标题",
+  "screen.pinboard_anytime.field.title.hint": "可选标题",
+  "screen.pinboard_anytime.field.body": "正文",
+  "screen.pinboard_anytime.field.body.hint": "在此输入便条…",
+  "screen.pinboard_anytime.location": "位于 %s, %s, %s（%s）",
+  "screen.pinboard_anytime.attach_location": "附上我的位置",
+
+  "pinboard_anytime.msg.delete_denied": "你无法删除这条便条。",
+  "pinboard_anytime.msg.board_full": "这块公告板已满。",
+  "pinboard_anytime.msg.player_limit": "你在末影公告板上的便条已达上限。",
+  "pinboard_anytime.msg.login_new_notes": "末影公告板上有 %s 条新便条。",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "制作一块公告板，给伙伴们留言",
+  "advancement.pinboard_anytime.ender.title": "越过末地",
+  "advancement.pinboard_anytime.ender.description": "制作一块末影公告板，在全服共享便条",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — 配置",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "每块本地公告板的最大便条数",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "末影公告板的最大便条数",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "每名玩家的末影便条上限（0 = 无限制）",
+  "pinboard_anytime.configuration.maxTitleLength": "标题最大长度（字符）",
+  "pinboard_anytime.configuration.maxBodyLength": "正文最大长度（字符）",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "本地删除仅限作者/管理员",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "末影删除仅限作者/管理员",
+  "pinboard_anytime.configuration.loginNotify": "登录时提示新的末影便条"
+}

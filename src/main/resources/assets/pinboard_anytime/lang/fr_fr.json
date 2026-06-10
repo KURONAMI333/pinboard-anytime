@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Tableau de notes",
+  "item.pinboard_anytime.pinboard": "Tableau de notes",
+  "block.pinboard_anytime.ender_pinboard": "Tableau de l'Ender",
+  "item.pinboard_anytime.ender_pinboard": "Tableau de l'Ender",
+
+  "block.pinboard_anytime.pinboard.tooltip": "Clic droit pour lire et épingler des notes.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "Tous les tableaux de l'Ender partagent les mêmes notes sur tout le serveur.",
+
+  "screen.pinboard_anytime.title": "Tableau de notes",
+  "screen.pinboard_anytime.ender_title": "Tableau de l'Ender",
+  "screen.pinboard_anytime.subtitle": "%d / %d notes",
+  "screen.pinboard_anytime.editor": "Nouvelle note",
+  "screen.pinboard_anytime.empty": "Aucune note pour l'instant",
+  "screen.pinboard_anytime.untitled": "Sans titre",
+  "screen.pinboard_anytime.no_selection": "Sélectionne une note dans la liste.",
+  "screen.pinboard_anytime.new": "Nouvelle",
+  "screen.pinboard_anytime.delete": "Supprimer",
+  "screen.pinboard_anytime.close": "Fermer",
+  "screen.pinboard_anytime.save": "Enregistrer",
+  "screen.pinboard_anytime.cancel": "Annuler",
+  "screen.pinboard_anytime.field.title": "Titre",
+  "screen.pinboard_anytime.field.title.hint": "Titre facultatif",
+  "screen.pinboard_anytime.field.body": "Corps",
+  "screen.pinboard_anytime.field.body.hint": "Écris ta note ici…",
+  "screen.pinboard_anytime.location": "à %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Joindre ma position",
+
+  "pinboard_anytime.msg.delete_denied": "Tu ne peux pas supprimer cette note.",
+  "pinboard_anytime.msg.board_full": "Ce tableau est plein.",
+  "pinboard_anytime.msg.player_limit": "Tu as atteint ta limite de notes sur le Tableau de l'Ender.",
+  "pinboard_anytime.msg.login_new_notes": "%s nouvelle(s) note(s) sur le Tableau de l'Ender.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Fabrique un tableau de notes et laisse un message à tes amis",
+  "advancement.pinboard_anytime.ender.title": "Au-delà de l'Ender",
+  "advancement.pinboard_anytime.ender.description": "Fabrique un Tableau de l'Ender pour partager des notes sur tout le serveur",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Configuration",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Notes max. par tableau local",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Notes max. sur le Tableau de l'Ender",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Notes Ender max. par joueur (0 = illimité)",
+  "pinboard_anytime.configuration.maxTitleLength": "Longueur max. du titre (caractères)",
+  "pinboard_anytime.configuration.maxBodyLength": "Longueur max. du corps (caractères)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Limiter la suppression locale à l'auteur/op",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Limiter la suppression Ender à l'auteur/op",
+  "pinboard_anytime.configuration.loginNotify": "Signaler les nouvelles notes Ender à la connexion"
+}

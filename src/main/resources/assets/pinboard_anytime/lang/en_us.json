@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Pinboard",
+  "item.pinboard_anytime.pinboard": "Pinboard",
+  "block.pinboard_anytime.ender_pinboard": "Ender Pinboard",
+  "item.pinboard_anytime.ender_pinboard": "Ender Pinboard",
+
+  "block.pinboard_anytime.pinboard.tooltip": "Right-click to read and pin notes.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "All Ender Pinboards share the same notes, server-wide.",
+
+  "screen.pinboard_anytime.title": "Pinboard",
+  "screen.pinboard_anytime.ender_title": "Ender Pinboard",
+  "screen.pinboard_anytime.subtitle": "%d / %d notes",
+  "screen.pinboard_anytime.editor": "New note",
+  "screen.pinboard_anytime.empty": "No notes yet",
+  "screen.pinboard_anytime.untitled": "Untitled",
+  "screen.pinboard_anytime.no_selection": "Select a note from the list.",
+  "screen.pinboard_anytime.new": "New",
+  "screen.pinboard_anytime.delete": "Delete",
+  "screen.pinboard_anytime.close": "Close",
+  "screen.pinboard_anytime.save": "Save",
+  "screen.pinboard_anytime.cancel": "Cancel",
+  "screen.pinboard_anytime.field.title": "Title",
+  "screen.pinboard_anytime.field.title.hint": "Optional title",
+  "screen.pinboard_anytime.field.body": "Body",
+  "screen.pinboard_anytime.field.body.hint": "Write your note here…",
+  "screen.pinboard_anytime.location": "at %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Attach my location",
+
+  "pinboard_anytime.msg.delete_denied": "You can't delete this note.",
+  "pinboard_anytime.msg.board_full": "This board is full.",
+  "pinboard_anytime.msg.player_limit": "You've reached your note limit on the Ender Pinboard.",
+  "pinboard_anytime.msg.login_new_notes": "%s new note(s) on the Ender Pinboard.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Craft a Pinboard and leave a note for your friends",
+  "advancement.pinboard_anytime.ender.title": "Across the End",
+  "advancement.pinboard_anytime.ender.description": "Craft an Ender Pinboard to share notes server-wide",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Configuration",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Max notes per local pinboard",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Max notes on the ender pinboard",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Max ender notes per player (0 = unlimited)",
+  "pinboard_anytime.configuration.maxTitleLength": "Max note title length (characters)",
+  "pinboard_anytime.configuration.maxBodyLength": "Max note body length (characters)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Restrict local deletes to author/op",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Restrict ender deletes to author/op",
+  "pinboard_anytime.configuration.loginNotify": "Notify of new ender notes on login"
+}

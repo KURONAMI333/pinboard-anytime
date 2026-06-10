@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Доска заметок",
+  "item.pinboard_anytime.pinboard": "Доска заметок",
+  "block.pinboard_anytime.ender_pinboard": "Эндер-доска",
+  "item.pinboard_anytime.ender_pinboard": "Эндер-доска",
+
+  "block.pinboard_anytime.pinboard.tooltip": "ПКМ, чтобы читать и прикреплять заметки.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "Все эндер-доски используют одни и те же заметки на всём сервере.",
+
+  "screen.pinboard_anytime.title": "Доска заметок",
+  "screen.pinboard_anytime.ender_title": "Эндер-доска",
+  "screen.pinboard_anytime.subtitle": "%d / %d заметок",
+  "screen.pinboard_anytime.editor": "Новая заметка",
+  "screen.pinboard_anytime.empty": "Заметок пока нет",
+  "screen.pinboard_anytime.untitled": "Без названия",
+  "screen.pinboard_anytime.no_selection": "Выберите заметку из списка.",
+  "screen.pinboard_anytime.new": "Создать",
+  "screen.pinboard_anytime.delete": "Удалить",
+  "screen.pinboard_anytime.close": "Закрыть",
+  "screen.pinboard_anytime.save": "Сохранить",
+  "screen.pinboard_anytime.cancel": "Отмена",
+  "screen.pinboard_anytime.field.title": "Заголовок",
+  "screen.pinboard_anytime.field.title.hint": "Необязательно",
+  "screen.pinboard_anytime.field.body": "Текст",
+  "screen.pinboard_anytime.field.body.hint": "Напишите заметку здесь…",
+  "screen.pinboard_anytime.location": "на %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Прикрепить моё местоположение",
+
+  "pinboard_anytime.msg.delete_denied": "Вы не можете удалить эту заметку.",
+  "pinboard_anytime.msg.board_full": "Эта доска заполнена.",
+  "pinboard_anytime.msg.player_limit": "Вы достигли лимита заметок на эндер-доске.",
+  "pinboard_anytime.msg.login_new_notes": "%s новых заметок на эндер-доске.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Создайте доску заметок и оставьте сообщение друзьям",
+  "advancement.pinboard_anytime.ender.title": "За пределы Энда",
+  "advancement.pinboard_anytime.ender.description": "Создайте эндер-доску, чтобы делиться заметками на всём сервере",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Настройки",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Макс. заметок на локальной доске",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Макс. заметок на эндер-доске",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Макс. эндер-заметок на игрока (0 = без лимита)",
+  "pinboard_anytime.configuration.maxTitleLength": "Макс. длина заголовка (символов)",
+  "pinboard_anytime.configuration.maxBodyLength": "Макс. длина текста (символов)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Ограничить локальное удаление автором/опером",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Ограничить удаление на эндер-доске автором/опером",
+  "pinboard_anytime.configuration.loginNotify": "Сообщать о новых эндер-заметках при входе"
+}

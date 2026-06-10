@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "facing=south,fill=0": { "model": "pinboard_anytime:block/pinboard_empty" },
+    "facing=west,fill=0":  { "model": "pinboard_anytime:block/pinboard_empty", "y": 90 },
+    "facing=north,fill=0": { "model": "pinboard_anytime:block/pinboard_empty", "y": 180 },
+    "facing=east,fill=0":  { "model": "pinboard_anytime:block/pinboard_empty", "y": 270 },
+
+    "facing=south,fill=1": { "model": "pinboard_anytime:block/pinboard" },
+    "facing=west,fill=1":  { "model": "pinboard_anytime:block/pinboard", "y": 90 },
+    "facing=north,fill=1": { "model": "pinboard_anytime:block/pinboard", "y": 180 },
+    "facing=east,fill=1":  { "model": "pinboard_anytime:block/pinboard", "y": 270 },
+
+    "facing=south,fill=2": { "model": "pinboard_anytime:block/pinboard_full" },
+    "facing=west,fill=2":  { "model": "pinboard_anytime:block/pinboard_full", "y": 90 },
+    "facing=north,fill=2": { "model": "pinboard_anytime:block/pinboard_full", "y": 180 },
+    "facing=east,fill=2":  { "model": "pinboard_anytime:block/pinboard_full", "y": 270 }
+  }
+}

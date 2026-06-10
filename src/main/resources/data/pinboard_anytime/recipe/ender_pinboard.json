@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    { "item": "minecraft:ender_eye" },
+    { "item": "pinboard_anytime:pinboard" }
+  ],
+  "result": {
+    "id": "pinboard_anytime:ender_pinboard",
+    "count": 1
+  }
+}

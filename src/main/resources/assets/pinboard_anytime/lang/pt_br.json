@@ -1,0 +1,50 @@
+{
+  "itemGroup.pinboard_anytime": "Pinboard, Anytime",
+
+  "block.pinboard_anytime.pinboard": "Mural",
+  "item.pinboard_anytime.pinboard": "Mural",
+  "block.pinboard_anytime.ender_pinboard": "Mural do End",
+  "item.pinboard_anytime.ender_pinboard": "Mural do End",
+
+  "block.pinboard_anytime.pinboard.tooltip": "Clique com o botão direito para ler e fixar notas.",
+  "block.pinboard_anytime.ender_pinboard.tooltip": "Todos os Murais do End compartilham as mesmas notas em todo o servidor.",
+
+  "screen.pinboard_anytime.title": "Mural",
+  "screen.pinboard_anytime.ender_title": "Mural do End",
+  "screen.pinboard_anytime.subtitle": "%d / %d notas",
+  "screen.pinboard_anytime.editor": "Nova nota",
+  "screen.pinboard_anytime.empty": "Nenhuma nota ainda",
+  "screen.pinboard_anytime.untitled": "Sem título",
+  "screen.pinboard_anytime.no_selection": "Selecione uma nota da lista.",
+  "screen.pinboard_anytime.new": "Nova",
+  "screen.pinboard_anytime.delete": "Excluir",
+  "screen.pinboard_anytime.close": "Fechar",
+  "screen.pinboard_anytime.save": "Salvar",
+  "screen.pinboard_anytime.cancel": "Cancelar",
+  "screen.pinboard_anytime.field.title": "Título",
+  "screen.pinboard_anytime.field.title.hint": "Título opcional",
+  "screen.pinboard_anytime.field.body": "Corpo",
+  "screen.pinboard_anytime.field.body.hint": "Escreva sua nota aqui…",
+  "screen.pinboard_anytime.location": "em %s, %s, %s (%s)",
+  "screen.pinboard_anytime.attach_location": "Anexar minha localização",
+
+  "pinboard_anytime.msg.delete_denied": "Você não pode excluir esta nota.",
+  "pinboard_anytime.msg.board_full": "Este mural está cheio.",
+  "pinboard_anytime.msg.player_limit": "Você atingiu seu limite de notas no Mural do End.",
+  "pinboard_anytime.msg.login_new_notes": "%s nova(s) nota(s) no Mural do End.",
+
+  "advancement.pinboard_anytime.root.title": "Pinboard, Anytime",
+  "advancement.pinboard_anytime.root.description": "Fabrique um Mural e deixe um recado para seus amigos",
+  "advancement.pinboard_anytime.ender.title": "Além do End",
+  "advancement.pinboard_anytime.ender.description": "Fabrique um Mural do End para compartilhar notas em todo o servidor",
+
+  "pinboard_anytime.configuration.title": "Pinboard, Anytime — Configuração",
+  "pinboard_anytime.configuration.maxNotesPerBoard": "Máx. de notas por mural local",
+  "pinboard_anytime.configuration.maxNotesEnderBoard": "Máx. de notas no Mural do End",
+  "pinboard_anytime.configuration.maxNotesPerPlayerEnder": "Máx. de notas do End por jogador (0 = ilimitado)",
+  "pinboard_anytime.configuration.maxTitleLength": "Comprimento máx. do título (caracteres)",
+  "pinboard_anytime.configuration.maxBodyLength": "Comprimento máx. do corpo (caracteres)",
+  "pinboard_anytime.configuration.restrictDeleteLocal": "Restringir exclusão local ao autor/op",
+  "pinboard_anytime.configuration.restrictDeleteEnder": "Restringir exclusão do End ao autor/op",
+  "pinboard_anytime.configuration.loginNotify": "Avisar sobre novas notas do End ao entrar"
+}

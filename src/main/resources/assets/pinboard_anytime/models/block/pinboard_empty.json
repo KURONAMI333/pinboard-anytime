@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "pinboard_anytime:block/pinboard_front_empty",
+    "front": "pinboard_anytime:block/pinboard_front_empty",
+    "side":  "pinboard_anytime:block/pinboard_side"
+  },
+  "elements": [
+    {
+      "from": [2, 1, 0],
+      "to":   [14, 15, 2],
+      "faces": {
+        "north": { "texture": "#side",  "uv": [2, 1, 14, 15] },
+        "south": { "texture": "#front", "uv": [2, 1, 14, 15] },
+        "east":  { "texture": "#side",  "uv": [0, 1, 2, 15]  },
+        "west":  { "texture": "#side",  "uv": [14, 1, 16, 15] },
+        "up":    { "texture": "#side",  "uv": [2, 0, 14, 2]  },
+        "down":  { "texture": "#side",  "uv": [2, 14, 14, 16] }
+      }
+    }
+  ]
+}
