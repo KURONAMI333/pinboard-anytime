@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Pinboard, Anytime icon — FINAL. KURONAMI333 picked C: slate rounded bg + board face (Subject-Max).
+"""Pinboard, Anytime icon — FINAL. Selected option C: slate rounded bg + board face (Subject-Max).
 
 Outputs:
   branding/pinboard_anytime_icon_512/256/128/64.png   publish masters
