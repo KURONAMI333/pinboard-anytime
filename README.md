@@ -2,7 +2,7 @@
 
 A craftable bulletin board for SMP servers. Leave notes for your friends — they'll see them next time they log in.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey.svg)](LICENSE)
 [![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen.svg)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.227%2B-orange.svg)](https://neoforged.net/)
 
@@ -72,7 +72,7 @@ This is a **server config**: it lives at `<world>/serverconfig/pinboard_anytime-
 
 ## License
 
-[MIT](LICENSE).
+[All Rights Reserved](LICENSE).
 
 ## Credits
 
