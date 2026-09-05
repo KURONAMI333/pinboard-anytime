@@ -1,16 +1,3 @@
-<!--
-KURONAMI store description (Modrinth body / CurseForge description — shared, English).
-Follows knowledge/STORE_BODY_FRAMEWORK.md (no version table, function-first hook, facts over adjectives).
-
-== Store fields (set separately from the body) ==
-SUMMARY: Wall-mounted bulletin boards for SMP — leave notes your friends see next time they log in. The ender variant shares one board server-wide.
-MODRINTH categories: social, utility | loaders: neoforge | versions: 1.21.1 | env: client + server (required both)
-MODRINTH slug: pinboard-anytime
-CURSEFORGE: main category = Server Utility; additional = Miscellaneous | summary: Wall-mounted bulletin boards for SMP. Leave notes for offline friends; the ender variant is shared server-wide.
--->
-
-# Pinboard, Anytime
-
 Pin a note to the wall; whoever comes by next reads it — even if you logged out hours ago.
 
 Voice chat and parties only work when everyone is online at the same time. On most SMP servers people aren't: time zones differ, schedules differ, someone always logs in to an empty server. This adds wall-mounted bulletin boards for exactly that gap — write a note by the iron farm saying "took 2 stacks, restocked Tuesday", and the next player who walks past sees it.
@@ -40,6 +27,8 @@ Voice chat and parties only work when everyone is online at the same time. On mo
 
 - Notes persist with the world: local boards store theirs in the block, the ender pool in world data.
 - Caps, lengths, delete permissions, and login alerts are configurable in `<world>/serverconfig/pinboard_anytime-server.toml` (synced to clients automatically).
-- Install on the server and on every client. No other mods required.
+- No other mods are required.
 
-Free to use in any modpack. Source and issues: https://github.com/KURONAMI333/pinboard-anytime
+Bugs and questions: comment on the CurseForge page, or DM @kuronami333 on X.
+
+All Rights Reserved. Modpack inclusion is allowed without permission or credit. Source: https://github.com/KURONAMI333/pinboard-anytime
