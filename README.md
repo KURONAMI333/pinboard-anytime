@@ -77,3 +77,11 @@ This is a **server config**: it lives at `<world>/serverconfig/pinboard_anytime-
 ## Credits
 
 - Author: KURONAMI
+
+## Downloads and support
+
+Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pinboard-anytime).
+
+For bugs and questions, comment on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/pinboard-anytime) or DM [@kuronami333 on X](https://x.com/kuronami333).
+
+[Source](https://github.com/KURONAMI333/pinboard-anytime) · [License](LICENSE)
